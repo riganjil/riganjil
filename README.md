@@ -1,16 +1,16 @@
-## Hi there 👋
+# Ari Maulana
 
-<!--
-**riganjil/riganjil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer based in Jakarta, Indonesia. Building SaaS tools, finance apps, and web products. Open to remote opportunities.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+PHP / Laravel, MySQL, JavaScript, Go, Docker
+
+## What I'm working on
+
+- A suite of standalone web tools (UUID generator, and others) built with Laravel
+- A personal finance and budgeting application
+
+## Contact
+
+- Website: [idelogi.com](http://idelogi.com/)

@@ -10,7 +10,3 @@ PHP / Laravel, Node.js, MySQL, JavaScript, Go, Docker
 
 - A suite of standalone web tools (UUID generator, and others) built with Laravel
 - A personal finance and budgeting application
-
-## Contact
-
-- Website: [idelogi.com](http://idelogi.com/)

@@ -4,7 +4,7 @@ Full-stack developer based in Jakarta, Indonesia. Building SaaS tools, finance a
 
 ## Stack
 
-PHP / Laravel, MySQL, JavaScript, Go, Docker
+PHP / Laravel, Node.js, MySQL, JavaScript, Go, Docker
 
 ## What I'm working on
 
